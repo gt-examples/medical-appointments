@@ -1,0 +1,115 @@
+{
+  "07d67c27674d05b9": {
+    "c": {
+      "c": [
+        "Tiempo de espera: ",
+        {
+          "i": 3,
+          "k": "_gt_n_3",
+          "v": "n"
+        },
+        " min"
+      ],
+      "i": 2,
+      "t": "p"
+    },
+    "i": 1,
+    "t": "div"
+  },
+  "1494ea7365429c30": "Esta es una aplicación de ejemplo creada con General Translation para demostrar la internacionalización. No es un servicio real de programación médica.",
+  "19ebc1b48e2c0f4d": "Citas médicas | General Translation",
+  "1e2507284e3da4af": "Disponibilidad del médico",
+  "22e049de69c4a14a": "Medicina familiar",
+  "2d8c968e984d1106": "Próximas citas",
+  "353b08f4363dbb2c": "Pendiente",
+  "42a02a4b27828027": "No disponible",
+  "45bc27a65dd82f2e": "Un planificador de citas médicas que demuestra la internacionalización con General Translation.",
+  "5c1e72aed56c1716": "Confirmada",
+  "6d7e0c44fced95a2": "Citas médicas",
+  "7371e41e0852885f": "Disponible",
+  "972a9ae2ecd02484": "Revisión anual",
+  "98b7a4e70ce35d5c": [
+    {
+      "c": [
+        {
+          "c": "Médicos disponibles",
+          "i": 2,
+          "t": "p"
+        },
+        {
+          "c": {
+            "i": 4,
+            "k": "_gt_n_4",
+            "v": "n"
+          },
+          "i": 3,
+          "t": "p"
+        }
+      ],
+      "i": 1,
+      "t": "div"
+    },
+    {
+      "c": [
+        {
+          "c": "Próximas citas",
+          "i": 6,
+          "t": "p"
+        },
+        {
+          "c": {
+            "i": 8,
+            "k": "_gt_n_8",
+            "v": "n"
+          },
+          "i": 7,
+          "t": "p"
+        }
+      ],
+      "i": 5,
+      "t": "div"
+    },
+    {
+      "c": [
+        {
+          "c": "Tiempo de espera promedio",
+          "i": 10,
+          "t": "p"
+        },
+        {
+          "c": [
+            {
+              "i": 12,
+              "k": "_gt_n_12",
+              "v": "n"
+            },
+            " min"
+          ],
+          "i": 11,
+          "t": "p"
+        }
+      ],
+      "i": 9,
+      "t": "div"
+    }
+  ],
+  "a26c264d0d56c2df": "Consulta dermatológica",
+  "b1180322dedd3eef": "No hay citas disponibles hoy",
+  "c696c1bb6250590f": "Pediatría",
+  "cf4c3f5eb99d9a15": "Visita de seguimiento",
+  "e7ed03b4fa18c0a8": "Cardiología",
+  "f1f7159684cbd9fc": "Dermatología",
+  "fa9becb560fb8fe5": [
+    {
+      "c": "Programador de citas",
+      "i": 1,
+      "t": "h2"
+    },
+    {
+      "c": "Reserve citas, consulte la disponibilidad de médicos y vea los tiempos de espera estimados, todo traducido en varios idiomas.",
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "fda63a8ec6ea2d7b": "Resumen de hoy"
+}

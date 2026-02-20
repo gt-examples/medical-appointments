@@ -1,0 +1,115 @@
+{
+  "07d67c27674d05b9": {
+    "c": {
+      "c": [
+        "Temps d'attente : ",
+        {
+          "i": 3,
+          "k": "_gt_n_3",
+          "v": "n"
+        },
+        " min"
+      ],
+      "i": 2,
+      "t": "p"
+    },
+    "i": 1,
+    "t": "div"
+  },
+  "1494ea7365429c30": "Il s'agit d'un exemple d'application développée avec General Translation pour illustrer l'internationalisation. Ce n'est pas un vrai service de planification médicale.",
+  "19ebc1b48e2c0f4d": "Rendez-vous médicaux | General Translation",
+  "1e2507284e3da4af": "Disponibilités du médecin",
+  "22e049de69c4a14a": "Médecine générale",
+  "2d8c968e984d1106": "Prochains rendez-vous",
+  "353b08f4363dbb2c": "En attente",
+  "42a02a4b27828027": "Non disponible",
+  "45bc27a65dd82f2e": "Un planificateur de rendez-vous médicaux démontrant l’internationalisation avec General Translation.",
+  "5c1e72aed56c1716": "Confirmé",
+  "6d7e0c44fced95a2": "Rendez-vous médicaux",
+  "7371e41e0852885f": "Disponible",
+  "972a9ae2ecd02484": "Bilan de santé annuel",
+  "98b7a4e70ce35d5c": [
+    {
+      "c": [
+        {
+          "c": "Médecins disponibles",
+          "i": 2,
+          "t": "p"
+        },
+        {
+          "c": {
+            "i": 4,
+            "k": "_gt_n_4",
+            "v": "n"
+          },
+          "i": 3,
+          "t": "p"
+        }
+      ],
+      "i": 1,
+      "t": "div"
+    },
+    {
+      "c": [
+        {
+          "c": "Rendez-vous à venir",
+          "i": 6,
+          "t": "p"
+        },
+        {
+          "c": {
+            "i": 8,
+            "k": "_gt_n_8",
+            "v": "n"
+          },
+          "i": 7,
+          "t": "p"
+        }
+      ],
+      "i": 5,
+      "t": "div"
+    },
+    {
+      "c": [
+        {
+          "c": "Temps d'attente moyen",
+          "i": 10,
+          "t": "p"
+        },
+        {
+          "c": [
+            {
+              "i": 12,
+              "k": "_gt_n_12",
+              "v": "n"
+            },
+            " min"
+          ],
+          "i": 11,
+          "t": "p"
+        }
+      ],
+      "i": 9,
+      "t": "div"
+    }
+  ],
+  "a26c264d0d56c2df": "Consultation dermatologique",
+  "b1180322dedd3eef": "Aucun rendez-vous disponible aujourd’hui",
+  "c696c1bb6250590f": "Pédiatrie",
+  "cf4c3f5eb99d9a15": "Consultation de suivi",
+  "e7ed03b4fa18c0a8": "Cardiologie",
+  "f1f7159684cbd9fc": "Dermatologie",
+  "fa9becb560fb8fe5": [
+    {
+      "c": "Planificateur de rendez-vous",
+      "i": 1,
+      "t": "h2"
+    },
+    {
+      "c": "Prenez des rendez-vous, vérifiez la disponibilité des médecins et consultez les temps d'attente estimés — le tout traduit en plusieurs langues.",
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "fda63a8ec6ea2d7b": "Aperçu de la journée"
+}
